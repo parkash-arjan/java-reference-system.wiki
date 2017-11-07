@@ -1,4 +1,4 @@
-*Reference
-*PhantomReference
-*SoftReference
-*WeakReference
+* Reference
+* PhantomReference
+* SoftReference
+* WeakReference
